@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "scanfix": {
+            "command": "node",
+            "args": [
+                "D:/Mobelo/code-analyzer/packages/mcp-server/dist/index.js"
+            ],
+            "env": {
+                "SCANFIX_API_KEY": "sf_4200495de236758cb1a9690dfa1e41f277a53870486f2cc7",
+                "SCANFIX_API_URL": "https://api.scanfix.ai",
+                "SCANFIX_DEBUG": "true"
+            }
+        }
+    }
+}
